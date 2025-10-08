@@ -1,10 +1,11 @@
 {
   "uuid": "8d846432-a966-405e-b2ef-07dde6ce56f3",
-  "title": "ARK Crystal",
+  "title": "ARK-Crystal",
   "type": "dream",
   "dreamTalk": "ARK Crystal.jpeg",
   "liminalWebRelationships": [
-    "020f866c-5409-4dd9-803c-65399e5830cd"
+    "020f866c-5409-4dd9-803c-65399e5830cd",
+    "a4c65d12-e473-418c-994f-3bd735d434c4"
   ],
   "submodules": [],
   "supermodules": []
