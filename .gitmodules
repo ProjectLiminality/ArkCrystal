@@ -1,3 +1,6 @@
 [submodule "VectorEquilibrium"]
 	path = VectorEquilibrium
 	url = https://github.com/ProjectLiminality/VectorEquilibrium.git
+[submodule "AcornMan"]
+	path = AcornMan
+	url = /Users/davidrug/DemoVault/AcornMan
