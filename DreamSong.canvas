@@ -1,80 +1,17 @@
 {
-  "nodes": [
-    {
-      "id": "c56ef08560b38a26",
-      "type": "file",
-      "file": "ArkCrystal/VectorEquilibrium/Vector Equilibrium.jpeg",
-      "x": -480,
-      "y": -740,
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "c52adc37912b8140",
-      "type": "text",
-      "text": "The structure of the aether",
-      "x": -405,
-      "y": -200,
-      "width": 250,
-      "height": 60
-    },
-    {
-      "id": "ebadf012ff6b8cd4",
-      "type": "file",
-      "file": "ArkCrystal/ARK Crystal.jpeg",
-      "x": -480,
-      "y": 20,
-      "width": 400,
-      "height": 300
-    },
-    {
-      "id": "832496415b94f528",
-      "type": "file",
-      "file": "ArkCrystal/AcornMan/AcornMan.png",
-      "x": -426,
-      "y": 480,
-      "width": 292,
-      "height": 400
-    },
-    {
-      "id": "ec71d1bce30076dd",
-      "type": "text",
-      "text": "Meet the Acorn Man!",
-      "x": 43,
-      "y": 652,
-      "width": 250,
-      "height": 60
-    }
-  ],
-  "edges": [
-    {
-      "id": "31fbebb95f424219",
-      "fromNode": "c56ef08560b38a26",
-      "fromSide": "bottom",
-      "toNode": "c52adc37912b8140",
-      "toSide": "top"
-    },
-    {
-      "id": "bdcc9cf1cedfd856",
-      "fromNode": "c52adc37912b8140",
-      "fromSide": "bottom",
-      "toNode": "ebadf012ff6b8cd4",
-      "toSide": "top"
-    },
-    {
-      "id": "ba89983889a877d2",
-      "fromNode": "ebadf012ff6b8cd4",
-      "fromSide": "bottom",
-      "toNode": "832496415b94f528",
-      "toSide": "top"
-    },
-    {
-      "id": "c2287e2fd2a607fb",
-      "fromNode": "832496415b94f528",
-      "fromSide": "right",
-      "toNode": "ec71d1bce30076dd",
-      "toSide": "left",
-      "toEnd": "none"
-    }
-  ]
+	"nodes":[
+		{"id":"c56ef08560b38a26","type":"file","file":"ArkCrystal/VectorEquilibrium/Vector Equilibrium.jpeg","x":-480,"y":-740,"width":400,"height":400},
+		{"id":"c52adc37912b8140","type":"text","text":"The structure of the aether","x":-405,"y":-200,"width":250,"height":60},
+		{"id":"ebadf012ff6b8cd4","type":"file","file":"ArkCrystal/ARK Crystal.jpeg","x":-480,"y":20,"width":400,"height":300},
+		{"id":"832496415b94f528","type":"file","file":"ArkCrystal/AcornMan/AcornMan.png","x":-426,"y":480,"width":292,"height":400},
+		{"id":"ec71d1bce30076dd","type":"text","text":"Meet the Acorn Man!","x":43,"y":652,"width":250,"height":60},
+		{"id":"81bb31dfc8f88bcc","x":-480,"y":1020,"width":400,"height":364,"type":"file","file":"PhotoelectricEffect/Photoelectric Effect.jpeg"}
+	],
+	"edges":[
+		{"id":"31fbebb95f424219","fromNode":"c56ef08560b38a26","fromSide":"bottom","toNode":"c52adc37912b8140","toSide":"top"},
+		{"id":"bdcc9cf1cedfd856","fromNode":"c52adc37912b8140","fromSide":"bottom","toNode":"ebadf012ff6b8cd4","toSide":"top"},
+		{"id":"ba89983889a877d2","fromNode":"ebadf012ff6b8cd4","fromSide":"bottom","toNode":"832496415b94f528","toSide":"top"},
+		{"id":"c2287e2fd2a607fb","fromNode":"832496415b94f528","fromSide":"right","toNode":"ec71d1bce30076dd","toSide":"left","toEnd":"none"},
+		{"id":"63d311c3a0c61e60","fromNode":"832496415b94f528","fromSide":"bottom","toNode":"81bb31dfc8f88bcc","toSide":"top"}
+	]
 }
