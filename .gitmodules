@@ -4,6 +4,3 @@
 [submodule "AcornMan"]
 	path = AcornMan
 	url = https://github.com/ProjectLiminality/AcornMan.git
-[submodule "PhotoelectricEffect"]
-	path = PhotoelectricEffect
-	url = https://github.com/ProjectLiminality/PhotoelectricEffect.git
